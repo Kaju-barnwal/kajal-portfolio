@@ -71,7 +71,21 @@
   @media(max-width:640px){ nav ul{ display:none; } }
 
   /* ---------------- HERO ---------------- */
-  .hero{ padding:80px 0 50px; }
+  .hero{ padding:60px 0 50px; display:flex; align-items:center; gap:50px; flex-wrap:wrap; }
+  .hero-text{ flex:1; min-width:280px; }
+  .hero-photo{
+    flex:0 0 300px;
+    background: linear-gradient(160deg, #1c2129, #0f1216);
+    border:1px solid var(--line);
+    border-radius:8px;
+    overflow:hidden;
+    aspect-ratio: 4/5;
+  }
+  .hero-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  @media(max-width:720px){
+    .hero{ flex-direction:column-reverse; }
+    .hero-photo{ flex:0 0 auto; width:100%; max-width:320px; }
+  }
   .hero .eyebrow{
     font-family:'IBM Plex Mono',monospace;
     font-size:12px; letter-spacing:0.14em; text-transform:uppercase;
@@ -247,17 +261,14 @@
 
   <!-- HERO -->
   <section class="hero" style="border-top:none;">
-    <img src="profile.png" alt="Kajal Barnwal" style="width:160px; height:160px; border-radius:50%; object-fit:cover; margin-bottom:24px; border:2px solid #7fd9b6;">
-    <div class="eyebrow">Data Analyst · Statistics · Applied AI</div>
-    <h1>Turning numbers into <em>decisions</em>, not just dashboards.</h1>
-    <p class="role-line">M.Sc Statistics graduate building analytics systems and AI-assisted tools — from credit risk models to LLM-powered copilots. Looking for Data Analyst / Product Analyst / Junior Data Scientist roles at product-driven companies.</p>
-
-    <div class="stat-strip">
-      <div class="stat"><div class="n">8.4</div><div class="l">B.Sc CGPA, BHU</div></div>
-      <div class="stat"><div class="n">6+</div><div class="l">End-to-end projects</div></div>
-      <div class="stat"><div class="n">4</div><div class="l">Analytics modules shipped</div></div>
-      <div class="stat"><div class="n">M.Sc</div><div class="l">Statistics, C.U. Rajasthan</div></div>
-    </div>
+      <div class="hero-text">
+        <div class="eyebrow">Data Analyst · Statistics · Applied AI</div>
+        <h1>Turning numbers into <em>decisions</em>, not just dashboards.</h1>
+        <p class="role-line">M.Sc Statistics graduate building analytics systems and AI-assisted tools — from credit risk models to LLM-powered copilots. Looking for Data Analyst / Product Analyst / Junior Data Scientist roles at product-driven companies.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="profile.png" alt="Kajal Barnwal">
+      </div>
   </section>
 
   <!-- ABOUT -->
